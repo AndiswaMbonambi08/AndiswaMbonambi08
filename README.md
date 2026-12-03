@@ -1,46 +1,48 @@
 # Andiswa Mbonambi
 
-Final-year Diploma in Information Technology (Software Development) student at Central University of Technology, and Software Developer Trainee at Bitcube. I build full-stack web and mobile applications with a focus on secure authentication, clean project structure and tested code.
+**Software Developer Trainee at Bitcube · Final-year IT student at Central University of Technology**
 
-I am looking for graduate programmes, internships and junior engineering roles in Free State, Gauteng, Durban or Cape Town.
+I build full-stack web and mobile applications, with a focus on secure authentication, clear authorization rules and tested code. I’m interested in what happens beyond the happy path: expired sessions, restricted data, failed requests and incomplete records.
 
-[LinkedIn](https://www.linkedin.com/in/andiswa-mbonambi) | [Email](mailto:andiswambonambi12@gmail.com) | [Portfolio](https://andiswambonambi08.github.io/andiswa-portfolio/)
+Open to graduate programmes, internships and junior engineering roles in the Free State, Gauteng, Durban or Cape Town.
 
-## Featured projects
+[LinkedIn](https://www.linkedin.com/in/andiswa-mbonambi) · [Portfolio](https://andiswambonambi08.github.io/andiswa-portfolio/) · [Email](mailto:andiswambonambi12@gmail.com)
 
-| Project | What it is | Stack |
-|---|---|---|
-| **RondiTrack** | Stokvel tracker with JWT auth, rotating refresh tokens, stokvel-scoped authorization and Testcontainers integration tests. Has a web client and a [Flutter app](https://github.com/AndiswaMbonambi08/RondiTrack-Flutter) | ASP.NET Core 10, PostgreSQL, React, TypeScript, Flutter |
-| **Helpdesk** | [Support-ticket system](https://github.com/AndiswaMbonambi08/Helpdesk) with roles, policies, internal staff notes and staff ticket management. Built one branch and pull request per feature. API, Sanctum tokens and Sail are next | PHP 8.4, Laravel 13, MySQL, Blade, PHPUnit, Docker |
-| **Financial System** | [Personal finance tracker](https://github.com/AndiswaMbonambi08/Financial-System) | ASP.NET Core MVC, Entity Framework Core |
+## Selected work
 
-## What I have practised
+**RondiTrack** — A stokvel tracker with React and Flutter clients, JWT authentication, rotating refresh tokens, stokvel-scoped authorization and Testcontainers integration tests.  
+`ASP.NET Core · PostgreSQL · React · TypeScript · Flutter`  
+[Mobile client](https://github.com/AndiswaMbonambi08/RondiTrack-Flutter)
 
-- **Secure authentication:** in-memory access tokens, rotating HttpOnly refresh cookies, single-flight token refresh and clearing cached data on sign-out (RondiTrack).
-- **Authorization:** policies and role checks that live in one place, with internal data filtered in the database query and not only in the view (Helpdesk).
-- **Team workflows:** branching, merging, pull request reviews, branch protection and CI.
-- **Agile planning:** user stories, acceptance criteria, sprint boards and documentation including READMEs and ADRs.
-- **Testing:** unit, feature and integration tests, including Testcontainers against a real database.
+**Helpdesk** — A support-ticket system with policy-based authorization, internal staff notes and database-level visibility rules. Developed through focused feature branches and pull requests.  
+`Laravel · MySQL · Blade · PHPUnit`  
+[Repository](https://github.com/AndiswaMbonambi08/Helpdesk)
 
-## Tech stack
+**Trailhead Gear** — A Shopify theme project using typed metafields, shared size-chart metaobjects, dynamic sources and conditional rendering for incomplete product data. GraphQL batching and validation exercises are in progress.  
+`Liquid · GraphQL · Shopify CLI`  
+[Repository](https://github.com/AndiswaMbonambi08/trailhead-gear-theme)
+
+## Engineering practice
+
+- Enforce access through policies and scoped queries, not just hidden UI.
+- Test behaviour through unit, feature and database-backed integration tests.
+- Keep changes reviewable with focused commits, pull requests and CI.
+- Document decisions and trade-offs alongside the code.
+
+## Toolkit
 
 | Area | Technologies |
 |---|---|
-| Languages | C#, PHP, TypeScript, Python, SQL, JavaScript, Dart |
-| Backend | ASP.NET Core 10, ASP.NET Core MVC, Entity Framework Core, Laravel, Eloquent, JWT auth with refresh tokens, rate limiting, idempotency keys |
-| Frontend | React, Vite, Tailwind CSS, TanStack Query, Blade, Flutter |
-| API tooling | OpenAPI, Scalar, openapi-typescript, openapi-fetch |
-| Databases | PostgreSQL, MySQL, SQLite, Supabase |
+| Backend | C#, ASP.NET Core, Entity Framework Core, PHP, Laravel |
+| Frontend & mobile | TypeScript, React, TanStack Query, Tailwind CSS, Flutter |
+| Commerce | Shopify Liquid, metafields, metaobjects, dynamic sources, GraphQL |
+| Data & delivery | PostgreSQL, MySQL, Docker, GitHub Actions, Git, PowerShell |
 | Testing | xUnit, PHPUnit, Testcontainers, Vitest, React Testing Library |
-| DevOps | Docker, Docker Compose, GitHub Actions (CI/CD) |
-| Web | HTML, CSS, Bootstrap |
-| Tools | Visual Studio, VS Code, PowerShell, Composer, Git, GitHub, Figma, oxlint |
 
-## Certifications
+## Qualifications
 
-- Microsoft Azure Fundamentals (AZ-900)
-- AI-901: in progress
+- Final-year Diploma in Information Technology, Software Development — Central University of Technology
+- Microsoft Azure Fundamentals — AZ-900
+- AI-901 preparation in progress
 
-## Outside tech
-
-Call of Duty, chess and Among Us: strategy and teamwork that keep me sharp.
+I’m looking for a team where I can contribute to real features, learn through thoughtful code review and grow into a dependable engineer.
