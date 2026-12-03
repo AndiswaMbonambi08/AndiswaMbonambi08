@@ -10,17 +10,17 @@ Open to graduate programmes, internships and junior engineering roles in the Fre
 
 ## Selected work
 
-**RondiTrack** — A stokvel tracker with React and Flutter clients, JWT authentication, rotating refresh tokens, stokvel-scoped authorization and Testcontainers integration tests.  
-`ASP.NET Core · PostgreSQL · React · TypeScript · Flutter`  
-[Mobile client](https://github.com/AndiswaMbonambi08/RondiTrack-Flutter)
+**RondiTrack** — A stokvel tracker with React, JWT authentication, rotating refresh tokens, stokvel-scoped authorization and Testcontainers integration tests.  
+`ASP.NET Core · PostgreSQL · React · TypeScript
+[RondiTrack](https://github.com/AndiswaMbonambi08/RondiTrack) 
 
 **Helpdesk** — A support-ticket system with policy-based authorization, internal staff notes and database-level visibility rules. Developed through focused feature branches and pull requests.  
 `Laravel · MySQL · Blade · PHPUnit`  
-[Repository](https://github.com/AndiswaMbonambi08/Helpdesk)
+[Helpdesk](https://github.com/AndiswaMbonambi08/Helpdesk)
 
 **Trailhead Gear** — A Shopify theme project using typed metafields, shared size-chart metaobjects, dynamic sources and conditional rendering for incomplete product data. GraphQL batching and validation exercises are in progress.  
 `Liquid · GraphQL · Shopify CLI`  
-[Repository](https://github.com/AndiswaMbonambi08/trailhead-gear-theme)
+
 
 ## Engineering practice
 
