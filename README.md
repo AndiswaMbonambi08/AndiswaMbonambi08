@@ -1,48 +1,84 @@
-# Andiswa Mbonambi
+# Hi, I'm Andiswa Mbonambi
 
-**Software Developer Trainee at Bitcube · Final-year IT student at Central University of Technology**
+**Software Developer Trainee at Bitcube | IT Diploma Student at CUT**
 
-I build full-stack web and mobile applications, with a focus on secure authentication, clear authorization rules and tested code. I’m interested in what happens beyond the happy path: expired sessions, restricted data, failed requests and incomplete records.
+I'm based in Bloemfontein, South Africa, and studying towards a Diploma in Information Technology at the Central University of Technology, with graduation expected in 2027.
 
-Open to graduate programmes, internships and junior engineering roles in the Free State, Gauteng, Durban or Cape Town.
+I'm completing a four-month software development traineeship at Bitcube and looking for a **software development internship** where I can build on my practical experience, contribute to a team and learn through code review.
+
+My main focus is **C# and ASP.NET Core**. My projects also explore React, TypeScript and Flutter. I'm particularly interested in how applications handle permissions, duplicate requests, expired sessions and failed operations.
 
 [LinkedIn](https://www.linkedin.com/in/andiswa-mbonambi) · [Portfolio](https://andiswambonambi08.github.io/andiswa-portfolio/) · [Email](mailto:andiswambonambi12@gmail.com)
 
-## Selected work
+## Selected projects
 
-**RondiTrack** — A stokvel tracker with React, JWT authentication, rotating refresh tokens, stokvel-scoped authorization and Testcontainers integration tests.  
-`ASP.NET Core · PostgreSQL · React · TypeScript
-[RondiTrack](https://github.com/AndiswaMbonambi08/RondiTrack) 
+### [RondiTrack](https://github.com/AndiswaMbonambi08/RondiTrack)
 
-**Helpdesk** — A support-ticket system with policy-based authorization, internal staff notes and database-level visibility rules. Developed through focused feature branches and pull requests.  
-`Laravel · MySQL · Blade · PHPUnit`  
-[Helpdesk](https://github.com/AndiswaMbonambi08/Helpdesk)
+A full-stack stokvel contribution and payout tracker with an ASP.NET Core API, PostgreSQL, and React and Next.js clients.
 
-**Trailhead Gear** — A Shopify theme project using typed metafields, shared size-chart metaobjects, dynamic sources and conditional rendering for incomplete product data. GraphQL batching and validation exercises are in progress.  
-`Liquid · GraphQL · Shopify CLI`  
+- Models memberships and permissions per stokvel.
+- Includes duplicate-request handling, transaction and concurrency checks, and scheduled cycle processing.
+- Contains backend and frontend tests, Docker configuration and CI workflows.
+- Documents outstanding work, including consistent user persistence and deployment considerations.
 
+**C# · ASP.NET Core · PostgreSQL · Entity Framework Core · React · TypeScript · Next.js**
 
-## Engineering practice
+### [RondiTrack Flutter](https://github.com/AndiswaMbonambi08/RondiTrack-Flutter)
 
-- Enforce access through policies and scoped queries, not just hidden UI.
-- Test behaviour through unit, feature and database-backed integration tests.
-- Keep changes reviewable with focused commits, pull requests and CI.
-- Document decisions and trade-offs alongside the code.
+A mobile client exploring session handling, API integration, local caching and persistent contribution retry state.
 
-## Toolkit
+- Uses Riverpod for state management, GoRouter for navigation and Dio for networking.
+- Includes local persistence with Drift and refresh-token storage through flutter_secure_storage.
+- Contains both API-backed and fake implementations; payout screens currently remain fake-backed.
 
-| Area | Technologies |
-|---|---|
-| Backend | C#, ASP.NET Core, Entity Framework Core, PHP, Laravel |
-| Frontend & mobile | TypeScript, React, TanStack Query, Tailwind CSS, Flutter |
-| Commerce | Shopify Liquid, metafields, metaobjects, dynamic sources, GraphQL |
-| Data & delivery | PostgreSQL, MySQL, Docker, GitHub Actions, Git, PowerShell |
-| Testing | xUnit, PHPUnit, Testcontainers, Vitest, React Testing Library |
+**Dart · Flutter · Riverpod · GoRouter · Dio · Drift**
 
-## Qualifications
+### [Student Management System](https://github.com/AndiswaMbonambi08/ASPNETCore-Student-Management-System)
 
-- Final-year Diploma in Information Technology, Software Development — Central University of Technology
-- Microsoft Azure Fundamentals — AZ-900
-- AI-901 preparation in progress
+An ASP.NET Core MVC learning project with Identity registration/login, administrator student management, enrolment, search, sorting and pagination.
 
-I’m looking for a team where I can contribute to real features, learn through thoughtful code review and grow into a dependable engineer.
+- Uses Entity Framework Core and SQLite.
+- Includes role-restricted administrator actions and profile photo uploads.
+- Further work includes record-ownership enforcement, upload validation and automated tests.
+
+**C# · ASP.NET Core MVC · Identity · Entity Framework Core · SQLite · Bootstrap**
+
+### [ToolShare](https://github.com/AndiswaMbonambi08/ToolShare)
+
+A focused Minimal API for checking out and returning shared tools.
+
+- Enforces loan rules and handles repeated checkout requests using idempotency keys.
+- Includes service and API tests covering successful operations, conflicts and parallel checkout attempts.
+- Uses in-memory storage and process-local checkout coordination; it is a demo rather than a production lending platform.
+
+**C# · .NET 10 · Minimal APIs · FluentValidation · Automated tests**
+
+## How I'm developing my skills
+
+- Building features and investigating what happens when requests fail or state changes unexpectedly.
+- Writing tests around business rules and permission boundaries.
+- Working with Git branches, pull requests and code-review feedback.
+- Documenting setup instructions, implementation decisions and known limitations.
+- Improving existing projects instead of only adding new features.
+
+## Main toolkit
+
+| Area | Technologies used in my projects |
+| --- | --- |
+| Backend | C#, ASP.NET Core, Entity Framework Core, Python |
+| Frontend | TypeScript, JavaScript, React, Next.js, HTML, CSS |
+| Mobile | Dart, Flutter, Riverpod |
+| Data | PostgreSQL, SQLite |
+| Tools | Git, GitHub, Docker, GitHub Actions, Visual Studio, VS Code |
+| Testing | xUnit, Testcontainers, Vitest, React Testing Library, Flutter tests |
+
+## Education and certification
+
+- **Diploma in Information Technology** — Central University of Technology, expected 2027; software development focus.
+- **Microsoft Certified: Azure Fundamentals (AZ-900).**
+
+## Let's connect
+
+I'm interested in software development internships and conversations with developers who can offer practical feedback on my work. My goal is to strengthen my fundamentals, contribute useful features and grow into a dependable developer.
+
+[Connect on LinkedIn](https://www.linkedin.com/in/andiswa-mbonambi)
