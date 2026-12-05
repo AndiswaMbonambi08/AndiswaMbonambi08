@@ -8,8 +8,6 @@ I'm completing a four-month software development traineeship at Bitcube and look
 
 My main focus is **C# and ASP.NET Core**. My projects also explore React, TypeScript and Flutter. I'm particularly interested in how applications handle permissions, duplicate requests, expired sessions and failed operations.
 
-[LinkedIn](https://www.linkedin.com/in/andiswa-mbonambi) · [Portfolio](https://andiswambonambi08.github.io/andiswa-portfolio/) · [Email](mailto:andiswambonambi12@gmail.com)
-
 ## Selected projects
 
 ### [RondiTrack](https://github.com/AndiswaMbonambi08/RondiTrack)
@@ -81,4 +79,4 @@ A focused Minimal API for checking out and returning shared tools.
 
 I'm interested in software development internships and conversations with developers who can offer practical feedback on my work. My goal is to strengthen my fundamentals, contribute useful features and grow into a dependable developer.
 
-[Connect on LinkedIn](https://www.linkedin.com/in/andiswa-mbonambi)
+[Connect on LinkedIn](https://www.linkedin.com/in/andiswa-mbonambi) · [Portfolio](https://andiswambonambi08.github.io/andiswa-portfolio/) · [Email](mailto:andiswambonambi12@gmail.com)
